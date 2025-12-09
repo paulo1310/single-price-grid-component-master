@@ -1,0 +1,91 @@
+body {
+    background-color: var(--grayish-blue);
+    font-family: 'Karla', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container {
+    width: 635px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: var(--light-gray);
+    height: 135px;
+    padding: 40px;
+    border-radius: 15px 15px 0 0;
+}
+
+.header h2 {
+    color: var(--cyan);
+}
+
+.header h3 {
+    color: var(--bright-yellow);
+}
+
+.header p {
+    color: var(--grayish-blue);
+}
+
+.cards {
+    display: flex;
+    height: 259px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--cyan);
+    color: var(--light-gray);
+    width: 318px;
+    padding: 40px;
+    border-radius: 0 0 0 15px;
+}
+
+.card span {
+    display: flex;
+    align-items: center;
+}
+
+.card .price {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.card .month {
+    margin-left: 10px;
+    color: rgba(162, 214, 218, 0.774);
+}
+
+.card button {
+    background-color: var(--bright-yellow);
+    border: none;
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    color: var(--light-gray);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.why-us {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--cyan-2);
+    color: var(--light-gray);
+    width: 318px;
+    padding: 30px;
+    border-radius: 0 0 15px 0;
+}
